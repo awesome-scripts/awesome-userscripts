@@ -1125,6 +1125,22 @@ Userscripts can be used w/ the following browsers:
 
 ### <img height=19 src="https://cdn.jsdelivr.net/gh/awesome-scripts/awesome-userscripts@master/assets/images/icons/sites/instagram/icon32.png"> Instagram
 
+<details> <!-- IG Clean Downloader -->
+    <summary><a href="https://github.com/mandy321/ig-clean-downloader#readme">IG Clean Downloader</a> - Downloads and previews highest-quality Instagram posts, carousels, Reels, Stories, Highlights, video thumbnails, and exact video frames with a built-in playback seekbar.</summary><br>
+    <blockquote>
+        <a href="https://github.com/mandy321/ig-clean-downloader#readme">
+            <img width=511 src="https://raw.githubusercontent.com/mandy321/ig-clean-downloader/main/assets/video-seekbar-frame-capture.jpg"></a>
+    </blockquote>
+    <blockquote>
+        💾 <a href="https://raw.githubusercontent.com/mandy321/ig-clean-downloader/main/ig-clean-downloader.user.js">
+            Install</a> /
+        📖 <a href="https://github.com/mandy321/ig-clean-downloader#readme">
+            Readme</a> /
+        🐛 <a href="https://github.com/mandy321/ig-clean-downloader/issues">
+            Report bug</a>
+    </blockquote>
+</details>
+
 <details> <!-- Instagram Background Play -->
     <summary><a href="https://github.com/Zingzy/instagram-background-play#readme">Instagram Background Play</a> - Keeps Instagram videos and reels playing when you switch tabs or windows, and keeps picture-in-picture live instead of frozen.</summary><br>
     <blockquote>
