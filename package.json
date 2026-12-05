@@ -9,7 +9,8 @@
     "lint:all": "eslint .",
     "lint:fix": "eslint . --fix --cache",
     "lint:fix-all": "eslint . --fix",
-    "check:readme": "node scripts/check-readme.mjs"
+    "check:readme": "node scripts/check-readme.mjs",
+    "test": "node --test"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

@@ -32,4 +32,5 @@ jobs:
           echo "$RUNNER_TEMP/npm-tools/bin" >> "$GITHUB_PATH"
       - run: npm ci --ignore-scripts
       - run: npm run lint:all
+      - run: npm test
       - run: npm run check:readme
