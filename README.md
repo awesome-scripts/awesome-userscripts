@@ -1073,6 +1073,22 @@ Userscripts can be used w/ the following browsers:
     </blockquote>
 </details>
 
+<details> <!-- Gemini Image Watermark Remover -->
+    <summary><a href="https://github.com/ACs-del/gemini-veo-watermark-remover">Gemini Image Watermark Remover</a> - Removes visible Gemini corner watermarks locally on Gemini and Google AI Studio using reverse alpha blending.</summary><br>
+    <blockquote>
+        <a href="https://github.com/ACs-del/gemini-veo-watermark-remover">
+            <img width=511 src="https://removegeminiwatermark.io/images/demo-after.webp"></a>
+    </blockquote>
+    <blockquote>
+        💾 <a href="https://removegeminiwatermark.io/userscript/gemini-veo-watermark-remover.user.js">
+            Install</a> /
+        📖 <a href="https://github.com/ACs-del/gemini-veo-watermark-remover/#readme">
+            Readme</a> /
+        🐛 <a href="https://github.com/ACs-del/gemini-veo-watermark-remover/issues">
+            Report bug</a>
+    </blockquote>
+</details>
+
 <details> <!-- GoogleGPT -->
     <summary><a href="https://codeberg.org/kudoai/googlegpt/#readme">GoogleGPT</a> - Adds AI chat & search summaries to Google Search, powered by the latest LLMs.</summary><br>
     <blockquote>
