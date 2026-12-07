@@ -626,7 +626,17 @@ Userscripts can be used w/ the following browsers:
             Report bug</a>
     </blockquote>
 </details>
-
+<details> <!-- AI Prompt Atom Combiner -->
+    <summary><a href="https://github.com/anchoringpoint/ai-prompt-atom-combiner">AI Prompt Atom Combiner</a> - Combine reusable prompt rules or presets and insert a replaceable block while preserving compatible chat drafts.</summary><br>
+    <blockquote>
+        💾 <a href="https://raw.githubusercontent.com/anchoringpoint/ai-prompt-atom-combiner/main/ai-prompt-atom-combiner.user.js">
+            Install</a> /
+        📖 <a href="https://github.com/anchoringpoint/ai-prompt-atom-combiner#readme">
+            Readme</a> /
+        🐛 <a href="https://github.com/anchoringpoint/ai-prompt-atom-combiner/issues">
+            Report bug</a>
+    </blockquote>
+</details>
 <details> <!-- AmazonGPT -->
     <summary><a href="https://codeberg.org/kudoai/amazongpt/#readme">AmazonGPT</a> - Adds AI chat & product/category summaries to Amazon shopping, powered by the latest LLMs.</summary><br>
     <blockquote>
