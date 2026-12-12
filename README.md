@@ -1634,6 +1634,22 @@ Userscripts can be used w/ the following browsers:
     </blockquote>
 </details>
 
+<details> <!-- YouTube Pause Autoplay, Force Quality & Clean Player -->
+    <summary><a href="https://github.com/deathline94/youtube-clean-player">YouTube Pause Autoplay, Force Quality & Clean Player</a> - Pauses autoplay while still buffering, locks default and fullscreen quality, keeps playlists autoplaying, hides endcards and watermarks.</summary><br>
+    <blockquote>
+        <a href="https://github.com/deathline94/youtube-clean-player">
+            <img width=511 src="https://greasyfork.s3.us-east-2.amazonaws.com/6f5yo97oc9toojxf0yhz9t4s5nm9"></a>
+    </blockquote>
+    <blockquote>
+        💾 <a href="https://raw.githubusercontent.com/deathline94/youtube-clean-player/main/youtube-clean-player.user.js">
+            Install</a> /
+        📖 <a href="https://github.com/deathline94/youtube-clean-player#readme">
+            Readme</a> /
+        🐛 <a href="https://github.com/deathline94/youtube-clean-player/issues">
+            Report bug</a>
+    </blockquote>
+</details>
+
 <details> <!-- YouTube Play All -->
     <summary><a href="https://github.com/RobertWesner/YouTube-Play-All">YouTube Play All</a> - Returns the classic "Play All" button for not just videos, but also shorts and livestreams.</summary><br>
     <blockquote>
