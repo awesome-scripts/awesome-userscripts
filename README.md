@@ -1483,10 +1483,10 @@ Userscripts can be used w/ the following browsers:
 </details>
 
 <details> <!-- Ultimate Text Selection Translator -->
-    <summary><a href="https://github.com/DREwX-code/Ultimate-Text-Selection-Translator">Ultimate Text Selection Translator</a> - Instantly translates selected text on any website using a shortcut and one-click button.</summary><br>
+    <summary><a href="https://github.com/DREwX-code/Ultimate-Text-Selection-Translator">Ultimate Text Selection Translator</a> - Instantly translates selected text in over 100 languages with a built-in dictionary, text-to-speech, voice dictation and OCR.</summary><br>
     <blockquote>
         <a href="https://github.com/DREwX-code/Ultimate-Text-Selection-Translator">
-            <img width=511 src="https://raw.githubusercontent.com/DREwX-code/Ultimate-Text-Selection-Translator/main/assets/UTST_poster.png"></a>
+            <img width=511 src="https://raw.githubusercontent.com/DREwX-code/Ultimate-Text-Selection-Translator/main/assets/utst-poster.png"></a>
     </blockquote>
     <blockquote>
         💾 <a href="https://update.greasyfork.org/scripts/536284/Ultimate-Text-Selection-Translator.user.js">
