@@ -713,6 +713,18 @@ Userscripts can be used w/ the following browsers:
     </blockquote>
 </details>
 
+<details> <!-- Chat to Markdown Exporter -->
+    <summary><a href="https://github.com/wiks-sq/chat-to-markdown">Chat to Markdown Exporter</a> - Copies or downloads the open ChatGPT or Claude conversation as Markdown, with optional YAML frontmatter.</summary><br>
+    <blockquote>
+        💾 <a href="https://raw.githubusercontent.com/wiks-sq/chat-to-markdown/main/userscript/chat-to-markdown.user.js">
+            Install</a> /
+        📖 <a href="https://github.com/wiks-sq/chat-to-markdown#readme">
+            Readme</a> /
+        🐛 <a href="https://github.com/wiks-sq/chat-to-markdown/issues">
+            Report bug</a>
+    </blockquote>
+</details>
+
 <details> <!-- ChatGPT Auto Refresh -->
     <summary><a href="https://codeberg.org/adamlui/chatgpt-auto-refresh/#readme">ChatGPT Auto Refresh</a> - Auto-sends background requests to keep sessions fresh & prevent Cloudflare checks + network errors.</summary><br>
     <blockquote>
