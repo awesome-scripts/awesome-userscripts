@@ -38,6 +38,7 @@ Userscripts can improve your browsing experience, and open a lot of possibilitie
   - [Instagram](#-instagram)
   - [Links](#-links)
   - [Media](#-media)
+  - [Muse](#-muse)
   - [Navigation](#-navigation)
   - [Passwords](#-passwords)
   - [Privacy](#-privacy)
@@ -1251,6 +1252,20 @@ Userscripts can be used w/ the following browsers:
         📢 <a href="https://github.com/hoothin/UserScripts/discussions">
             Discuss</a> /
         🐛 <a href="https://github.com/hoothin/UserScripts/issues">
+            Report bug</a>
+    </blockquote>
+</details>
+
+### Muse
+
+<details> <!-- Muse.ai Quote Selected Text & Partial Reply -->
+    <summary><a href="https://github.com/deathline94/muse-quote-reply">Muse.ai Quote Selected Text & Partial Reply</a> - Quote-reply to part of a Muse (muse.ai) response: highlight text, click the floating Quote button, and the excerpt is inserted into the composer as a Markdown blockquote.</summary><br>
+    <blockquote>
+        💾 <a href="https://raw.githubusercontent.com/deathline94/muse-quote-reply/main/muse-quote-reply.user.js">
+            Install</a> /
+        📖 <a href="https://github.com/deathline94/muse-quote-reply/#readme">
+            Readme</a> /
+        🐛 <a href="https://github.com/deathline94/muse-quote-reply/issues">
             Report bug</a>
     </blockquote>
 </details>
