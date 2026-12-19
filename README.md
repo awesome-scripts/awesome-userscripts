@@ -1122,6 +1122,22 @@ Userscripts can be used w/ the following browsers:
     </blockquote>
 </details>
 
+<details> <!-- Instagram Unreeled -->
+    <summary><a href="https://github.com/Toolbloxindex/instagram-unreeled#readme">Instagram Unreeled</a> - Blocks Instagram Reels, Explore, Search and the home feed while keeping direct messages, stories and your profile.</summary><br>
+    <blockquote>
+        <a href="https://github.com/Toolbloxindex/instagram-unreeled">
+            <img width=511 src="https://raw.githubusercontent.com/Toolbloxindex/instagram-unreeled/main/docs/demo.gif"></a>
+    </blockquote>
+    <blockquote>
+        💾 <a href="https://update.greasyfork.org/scripts/611879/Instagram%20Unreeled.user.js">
+            Install</a> /
+        📖 <a href="https://github.com/Toolbloxindex/instagram-unreeled#readme">
+            Readme</a> /
+        🐛 <a href="https://github.com/Toolbloxindex/instagram-unreeled/issues">
+            Report bug</a>
+    </blockquote>
+</details>
+
 
 ### <picture><source type="image/png" media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/awesome-scripts/awesome-userscripts@f11c95f/assets/images/icons/symbols/link/white/icon32.png"><img height=17 src="https://cdn.jsdelivr.net/gh/awesome-scripts/awesome-userscripts@f11c95f/assets/images/icons/symbols/link/black/icon32.png"></picture> Links
 
