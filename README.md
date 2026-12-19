@@ -1656,6 +1656,22 @@ Userscripts can be used w/ the following browsers:
     </blockquote>
 </details>
 
+<details> <!-- YouTube Transcript Button -->
+    <summary><a href="https://github.com/tubeagentkit/youtube-transcript-userscript">YouTube Transcript Button</a> - Adds a Transcript button to the action row of videos and Shorts that opens the full timestamped transcript in a new tab.</summary><br>
+    <blockquote>
+        <a href="https://github.com/tubeagentkit/youtube-transcript-userscript">
+            <img width=511 src="https://cdn.jsdelivr.net/gh/tubeagentkit/youtube-transcript-userscript@836c771/assets/screenshot.png"></a>
+    </blockquote>
+    <blockquote>
+        💾 <a href="https://raw.githubusercontent.com/tubeagentkit/youtube-transcript-userscript/main/youtube-transcript-button.user.js">
+            Install</a> /
+        📖 <a href="https://github.com/tubeagentkit/youtube-transcript-userscript#readme">
+            Readme</a> /
+        🐛 <a href="https://github.com/tubeagentkit/youtube-transcript-userscript/issues">
+            Report bug</a>
+    </blockquote>
+</details>
+
 <img height=6px width="100%" src="https://cdn.jsdelivr.net/gh/awesome-scripts/awesome-userscripts/assets/images/separators/gradient-aqua.png">
 
 ## Tutorials
