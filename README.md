@@ -1482,6 +1482,16 @@ Userscripts can be used w/ the following browsers:
     </blockquote>
 </details>
 
+<details> <!-- Inkline Translate - Bilingual Web Translator -->
+    <summary><a href="https://greasyfork.org/en/scripts/612064-inkline-translate-bilingual-web-translator">Inkline Translate - Bilingual Web Translator</a> - Translates a web page and shows the translation under each original paragraph, with selected-text and input-box translation.</summary><br>
+    <blockquote>
+        💾 <a href="https://update.greasyfork.org/scripts/612064/Inkline%20Translate%20-%20Bilingual%20Web%20Translator.user.js">
+            Install</a> /
+        📖 <a href="https://github.com/dufu2614/browser-tools-guides/blob/master/moyi/userscript-mobile-bilingual-guide.md">
+            Readme</a>
+    </blockquote>
+</details>
+
 <details> <!-- Ultimate Text Selection Translator -->
     <summary><a href="https://github.com/DREwX-code/Ultimate-Text-Selection-Translator">Ultimate Text Selection Translator</a> - Instantly translates selected text on any website using a shortcut and one-click button.</summary><br>
     <blockquote>
