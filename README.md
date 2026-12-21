@@ -1369,6 +1369,22 @@ Userscripts can be used w/ the following browsers:
 
 ### <img height=17 src="https://cdn.jsdelivr.net/gh/awesome-scripts/awesome-userscripts@66d5192/assets/images/icons/sites/reddit/icon32.png"> Reddit
 
+<details> <!-- NoBsDL Reddit Downloader -->
+    <summary><a href="https://github.com/samrtulethtb/nobsdl-reddit-downloader">NoBsDL Reddit Downloader</a> - Downloads Reddit videos with sound (MP4/MP3), full-size images, galleries as one ZIP, GIFs and loaded comments (JSON/CSV/Markdown), with per-feature toggles.</summary><br>
+    <blockquote>
+        <a href="https://github.com/samrtulethtb/nobsdl-reddit-downloader">
+            <img width=511 src="https://raw.githubusercontent.com/samrtulethtb/nobsdl-reddit-downloader/main/media/demo.gif"></a>
+    </blockquote>
+    <blockquote>
+        💾 <a href="https://raw.githubusercontent.com/samrtulethtb/nobsdl-reddit-downloader/main/nobsdl-reddit-media.user.js">
+            Install</a> /
+        📖 <a href="https://github.com/samrtulethtb/nobsdl-reddit-downloader#readme">
+            Readme</a> /
+        🐛 <a href="https://github.com/samrtulethtb/nobsdl-reddit-downloader/issues">
+            Report bug</a>
+    </blockquote>
+</details>
+
 <details> <!-- Reddit Scroller -->
     <summary><a href="https://github.com/YokoAC/reddit-scroller">Reddit Scroller</a> - Auto-scrolls feeds and threads with the numpad, with an on-screen readout of speed, state and the post in focus.</summary><br>
     <blockquote>
