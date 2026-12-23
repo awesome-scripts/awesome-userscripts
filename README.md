@@ -1125,6 +1125,18 @@ Userscripts can be used w/ the following browsers:
 
 ### <picture><source type="image/png" media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/awesome-scripts/awesome-userscripts@f11c95f/assets/images/icons/symbols/link/white/icon32.png"><img height=17 src="https://cdn.jsdelivr.net/gh/awesome-scripts/awesome-userscripts@f11c95f/assets/images/icons/symbols/link/black/icon32.png"></picture> Links
 
+<details> <!-- Campaign Tag Check -->
+    <summary><a href="https://maestrogtm.com/linkedin-ads-reporting/#campaign-tag-check">Campaign Tag Check</a> - Check a landing page for missing, repeated, empty, or misplaced UTM tags from the userscript menu.</summary><br>
+    <blockquote>
+        💾 <a href="https://raw.githubusercontent.com/timkeeeeeen/maestro-campaign-tag-check/main/campaign-tags.user.js">
+            Install</a> /
+        📖 <a href="https://github.com/timkeeeeeen/maestro-campaign-tag-check#readme">
+            Readme</a> /
+        🐛 <a href="https://github.com/timkeeeeeen/maestro-campaign-tag-check/issues">
+            Report bug</a>
+    </blockquote>
+</details>
+
 <details> <!-- Don't track me Google -->
     <summary><a href="https://github.com/Rob--W/dont-track-me-google">Don't track me Google</a> - Removes link conversion in Google Search/Maps links.</summary><br>
     <blockquote>
