@@ -41,6 +41,7 @@ Userscripts can improve your browsing experience, and open a lot of possibilitie
   - [Navigation](#-navigation)
   - [Passwords](#-passwords)
   - [Privacy](#-privacy)
+  - - [Productivity](#productivity)
   - [Quora](#-quora)
   - [Reddit](#-reddit)
   - [Stremio](#-stremio)
@@ -1345,6 +1346,26 @@ Userscripts can be used w/ the following browsers:
         📢 <a href="https://github.com/victornpb/undiscord/discussions">
             Discuss</a> /
         🐛 <a href="https://github.com/victornpb/undiscord/issues">
+            Report bug</a>
+    </blockquote>
+</details>
+
+### Productivity
+
+<details> <!-- NCF -->
+    <summary><a href="https://github.com/xliking/NCF">NCF</a> - Highlight any web page into Notion, with AI summaries, image hosting and disposable email backed by a Worker in your own Cloudflare account.</summary><br>
+    <blockquote>
+        <a href="https://github.com/xliking/NCF">
+            <img width=511 src="https://raw.githubusercontent.com/xliking/NCF/main/shots/panel.jpg"></a>
+    </blockquote>
+    <blockquote>
+        💾 <a href="https://raw.githubusercontent.com/xliking/NCF/main/notion-quick-capture.user.js">
+            Install</a> /
+        📖 <a href="https://github.com/xliking/NCF/blob/main/README.en.md">
+            Readme</a> /
+        📢 <a href="https://github.com/xliking/NCF/issues">
+            Discuss</a> /
+        🐛 <a href="https://github.com/xliking/NCF/issues">
             Report bug</a>
     </blockquote>
 </details>
