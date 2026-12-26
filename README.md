@@ -1018,6 +1018,23 @@ Userscripts can be used w/ the following browsers:
     </blockquote>
 </details>
 
+<details> <!-- GitHub VSIX Themer -->
+    <summary><a href="https://github.com/ralphocdol/github-vsix-themer">GitHub VSIX Themer</a> - Theme GitHub with VS Code themes using VSIX.</summary><br>
+    <blockquote>
+        <a href="https://github.com/ralphocdol/github-vsix-themer">
+            <img width=600 src="https://raw.githubusercontent.com/ralphocdol/github-vsix-themer/refs/heads/main/docs/screenshots/themes-dark.png">
+        </a>
+    </blockquote>
+    <blockquote>
+        💾 <a href="https://update.greasyfork.org/scripts/612553/GitHub%20VSIX%20Themer.user.js">
+            Install</a> /
+        📖 <a href="https://github.com/ralphocdol/github-vsix-themer/blob/main/README.md">
+            Readme</a> /
+        🐛 <a href="https://github.com/ralphocdol/github-vsix-themer/issues">
+            Report bug</a>
+    </blockquote>
+</details>
+
 <details> <!-- Sort Github Commits By Last Edited -->
     <summary><a href="https://greasyfork.org/zh-CN/scripts/522083">Sort Github Commits By Last Edited</a> - Add a button to sort GitHub commits by last edited time.</summary><br>
     <blockquote>
