@@ -747,6 +747,18 @@ Userscripts can be used w/ the following browsers:
     </blockquote>
 </details>
 
+<details> <!-- Ouba AO3 Full-Cast Audiobook Maker -->
+    <summary><a href="https://github.com/ouba-studio/ouba-extensions#readme">Ouba AO3 Full-Cast Audiobook Maker</a> - Add a one-click local Kokoro-82M multi-voice audiobook button to Archive of Our Own (AO3) work pages.</summary><br>
+    <blockquote>
+        💾 <a href="https://github.com/ouba-studio/ouba-extensions/raw/main/packages/ao3-userscript/ouba-ao3-fullcast-audiobook.user.js">
+            Install</a> /
+        📖 <a href="https://github.com/ouba-studio/ouba-extensions#readme">
+            Readme</a> /
+        🐛 <a href="https://github.com/ouba-studio/ouba-extensions/issues">
+            Report bug</a>
+    </blockquote>
+</details>
+
 <details> <!-- ChatGPT Exporter -->
     <summary><a href="https://github.com/pionxzh/chatgpt-exporter">ChatGPT Exporter</a> - Export and share your ChatGPT conversation history (Markdown, JSON, PNG, PDF).</summary><br>
     <blockquote>
