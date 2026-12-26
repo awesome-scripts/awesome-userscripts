@@ -1019,7 +1019,7 @@ Userscripts can be used w/ the following browsers:
 </details>
 
 <details> <!-- GitHub VSIX Themer -->
-    <summary><a href="https://github.com/ralphocdol/github-vsix-themer">GitHub VSIX Themer</a> - Theme GitHub with VS Code themes using VSIX</summary><br>
+    <summary><a href="https://github.com/ralphocdol/github-vsix-themer">GitHub VSIX Themer</a> - Theme GitHub with VS Code themes using VSIX.</summary><br>
     <blockquote>
         <a href="https://github.com/ralphocdol/github-vsix-themer">
             <img width=600 src="https://raw.githubusercontent.com/ralphocdol/github-vsix-themer/refs/heads/main/docs/screenshots/themes-dark.png">
