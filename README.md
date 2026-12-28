@@ -851,6 +851,22 @@ Userscripts can be used w/ the following browsers:
     </blockquote>
 </details>
 
+<details> <!-- Make this song: button for AI chat lyrics -->
+    <summary><a href="https://greasyfork.org/en/scripts/613348-make-this-song-button-for-ai-chat-lyrics">Make this song: button for AI chat lyrics</a> - Finds song lyrics in replies from ChatGPT and other AI chats, and adds buttons that copy them or open them in a free song maker.</summary><br>
+    <blockquote>
+        <a href="https://greasyfork.org/en/scripts/613348-make-this-song-button-for-ai-chat-lyrics">
+            <img width=511 src="https://github.com/user-attachments/assets/07e211e4-c07b-406a-886a-54dc570783d9"></a>
+    </blockquote>
+    <blockquote>
+        💾 <a href="https://update.greasyfork.org/scripts/613348/Make%20this%20song%3A%20button%20for%20AI%20chat%20lyrics.user.js">
+            Install</a> /
+        📖 <a href="https://greasyfork.org/en/scripts/613348-make-this-song-button-for-ai-chat-lyrics">
+            Readme</a> /
+        🐛 <a href="https://greasyfork.org/en/scripts/613348-make-this-song-button-for-ai-chat-lyrics/feedback">
+            Report bug</a>
+    </blockquote>
+</details>
+
 ### <picture><source type="image/png" media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/awesome-scripts/awesome-userscripts@f11c95f/assets/images/icons/sites/discord/white/icon256.png"><img height=17 src="https://cdn.jsdelivr.net/gh/awesome-scripts/awesome-userscripts@f11c95f/assets/images/icons/sites/discord/icon256.png"></picture> Discord
 
 <details> <!-- Undiscord -->
