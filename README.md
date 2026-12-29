@@ -665,6 +665,16 @@ Userscripts can be used w/ the following browsers:
 
 ### <picture><source type="image/png" media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/awesome-scripts/awesome-userscripts@f11c95f/assets/images/icons/sites/chatgpt/white-on-black/icon50.png"><img height=21 src="https://cdn.jsdelivr.net/gh/awesome-scripts/awesome-userscripts@f11c95f/assets/images/icons/sites/chatgpt/black-on-white/icon50.png"></picture> ChatGPT
 
+<details> <!-- AI Subscription Price Compare -->
+    <summary><a href="https://greasyfork.org/en/scripts/611019">AI Subscription Price Compare</a> - Shows sourced ChatGPT Plus, Claude Pro and Gemini subscription price ranges on official pricing pages.</summary><br>
+    <blockquote>
+        💾 <a href="https://update.greasyfork.org/scripts/611019/AI%E8%AE%A2%E9%98%85%E6%AF%94%E4%BB%B7%E6%B5%AE%E5%B1%82%EF%BC%88ChatGPTClaudeGemini%E5%AE%9A%E4%BB%B7%E9%A1%B5%EF%BC%89.user.js">
+            Install</a> /
+        📖 <a href="https://shukaplanet.com">
+            Readme</a>
+    </blockquote>
+</details>
+
 <details> <!-- AmazonGPT -->
     <summary><a href="https://codeberg.org/kudoai/amazongpt/#readme">AmazonGPT</a> - Adds AI chat & product/category summaries to Amazon shopping, powered by the latest LLMs.</summary><br>
     <blockquote>
