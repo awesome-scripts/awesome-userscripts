@@ -1522,6 +1522,21 @@ Userscripts can be used w/ the following browsers:
 
 ### <picture><source type="image/png" media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/awesome-scripts/awesome-userscripts@f11c95f/assets/images/icons/sites/youtube/white/icon32.png"><img height=17 src="https://cdn.jsdelivr.net/gh/awesome-scripts/awesome-userscripts@f11c95f/assets/images/icons/sites/youtube/icon32.png"></picture> YouTube
 
+<details> <!-- Clean YouTube -->
+    <summary><a href="https://greasyfork.org/en/scripts/609035-clean-youtube">Clean YouTube</a> - Strips recommendations, autoplay, Shorts, promos, notifications, Subscribe and Dislike from YouTube, desktop and mobile.</summary><br>
+    <blockquote>
+        <p>No settings panel.</p>
+    </blockquote>
+    <blockquote>
+        💾 <a href="https://raw.githubusercontent.com/geragarazagh/userscripts/main/youtube/clean-youtube.user.js">
+            Install</a> /
+        📖 <a href="https://github.com/geragarazagh/userscripts#readme">
+            Readme</a> /
+        🐛 <a href="https://github.com/geragarazagh/userscripts/issues">
+            Report bug</a>
+    </blockquote>
+</details>
+
 <details> <!-- Disable YouTube Hotkeys with Modern Settings Page -->
     <summary><a href="https://greasyfork.org/en/scripts/563265-disable-youtube-hotkeys-with-modern-settings-page">Disable YouTube Hotkeys with Modern Settings Page</a> - Blocks selected YouTube hotkeys with fine-grained control.</summary><br>
     <blockquote>
