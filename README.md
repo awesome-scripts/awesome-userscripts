@@ -574,6 +574,18 @@ Userscripts can be used w/ the following browsers:
     </blockquote>
 </details>
 
+<details> <!-- NewOutlookPatcher -->
+    <summary><a href="https://github.com/poohpiggy/NewOutlookPatcher-Userscript/#readme">NewOutlookPatcher</a> - Hides ads, promoted entries, banners and nags on Outlook on the Web with 12 toggleable rules.</summary><br>
+    <blockquote>
+        💾 <a href="https://raw.githubusercontent.com/poohpiggy/NewOutlookPatcher-Userscript/main/new-outlook-patcher.user.js">
+            Install</a> /
+        📖 <a href="https://github.com/poohpiggy/NewOutlookPatcher-Userscript/#readme">
+            Readme</a> /
+        🐛 <a href="https://github.com/poohpiggy/NewOutlookPatcher-Userscript/issues">
+            Report bug</a>
+    </blockquote>
+</details>
+
 <details> <!-- Simple Sponsor Skipper -->
     <summary><a href="https://greasyfork.org/scripts/453320-simple-sponsor-skipper">Simple Sponsor Skipper</a> - Skips annoying intros, sponsors and filler using the SponsorBlock API. Compatible w/ YouTube, Invidious, CloudTube & Odysee.</summary><br>
     <blockquote>
