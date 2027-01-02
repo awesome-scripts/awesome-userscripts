@@ -1656,6 +1656,22 @@ Userscripts can be used w/ the following browsers:
     </blockquote>
 </details>
 
+<details> <!-- YTSort -->
+    <summary><a href="https://github.com/LunarWerxs/YTSort">YTSort</a> - Sort any YouTube playlist you own by video length, with dry-run preview, duration range filtering, totals, and CSV export.</summary><br>
+    <blockquote>
+        <a href="https://github.com/LunarWerxs/YTSort">
+            <img width=511 src="https://raw.githubusercontent.com/LunarWerxs/YTSort/main/assets/panel.jpg"></a>
+    </blockquote>
+    <blockquote>
+        💾 <a href="https://raw.githubusercontent.com/LunarWerxs/YTSort/main/extension/ytsort2.user.js">
+            Install</a> /
+        📖 <a href="https://github.com/LunarWerxs/YTSort#readme">
+            Readme</a> /
+        🐛 <a href="https://github.com/LunarWerxs/YTSort/issues">
+            Report bug</a>
+    </blockquote>
+</details>
+
 <img height=6px width="100%" src="https://cdn.jsdelivr.net/gh/awesome-scripts/awesome-userscripts/assets/images/separators/gradient-aqua.png">
 
 ## Tutorials
